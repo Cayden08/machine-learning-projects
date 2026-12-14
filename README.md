@@ -18,6 +18,7 @@ Two machine learning projects from my Diploma in Applied AI and Analytics at Sin
 - **Data:** 20,000 machine records (temperature, rotation speed, torque, tool wear and more), with only about 3.4% faulty, so the classes are heavily imbalanced.
 - **Approach:** Compared KNN and Random Forest against a dummy baseline, judging models on recall and F1 for the faulty class rather than overall accuracy, since accuracy is misleading when most machines are healthy. Tuned with GridSearchCV.
 - **Result:** Random Forest caught **81% of faults (faulty-class F1: 0.89)**, compared with 46% for KNN.
+
 ![KNN vs Random Forest](fault_detection_results.png)
 
 ## Housing Price Prediction
@@ -32,6 +33,8 @@ Two machine learning projects from my Diploma in Applied AI and Analytics at Sin
 
 - **Approach:** Used PCA for dimensionality reduction, Isolation Forest to detect outliers, and compared three clustering models: KMeans, Agglomerative and DBSCAN.
 - **Result:** Identified a low-income segment spending **3.42× its income**, a group worth flagging for a business.
+  
+![Clustering model comparison](customer_clusters.png)
 
 ## Energy Consumption Forecasting
 
@@ -41,6 +44,7 @@ Two machine learning projects from my Diploma in Applied AI and Analytics at Sin
 - **Approach:** Compared ARIMA, SARIMA, Auto-ARIMA and Holt-Winters models.
 - **Result:** The tuned models overfit, so I kept the simpler baseline models, which generalised better to unseen data.
 
+![Electricity forecast](electricity_forecast.png)
 ---
 
 ## Repository contents
